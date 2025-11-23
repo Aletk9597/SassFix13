@@ -1,0 +1,134 @@
+$color-fondo: #0d1117; // fondo estilo devops / dashboards
+$color-card: #161b22; // contenedor técnico
+$color-primario: #1f6feb; // azul soporte técnico
+$color-secundario: #58a6ff; // azul claro interactivo
+$color-success: #3fb950; // verde diagnóstico
+$color-alert: #f85149; // error técnico
+$texto: #c9d1d9;
+
+// ESPACIADOS Y TAMAÑOS
+$padding: 20px;
+$base: 10px;
+
+$tipo-caja: diagnostico;
+
+body {
+    background: $color-fondo;
+    color: $texto;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.header {
+    background: $color-card;
+    padding: $padding;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .5);
+}
+
+.header h1 {
+    color: $color-secundario;
+}
+
+.navbar a {
+    color: $color-primario;
+    text-decoration: none;
+    margin: 0 12px;
+
+    &:hover {
+        color: lighten($color-secundario, 10%);
+    }
+}
+
+.hero {
+    padding: $padding;
+    height: $base * 22;
+    background: linear-gradient(90deg, $color-primario, $color-secundario);
+    color: #0d1117;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, .3);
+}
+
+.hero h2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.hero p {
+    margin-top: $base;
+    font-size: 1.1rem;
+}
+
+.btn {
+    margin-top: $base * 2;
+    padding: $base $base * 2;
+    background: $color-card;
+    color: $color-secundario;
+    border: 1px solid $color-secundario;
+    cursor: pointer;
+
+    &:hover {
+        background: $color-secundario;
+        color: #0d1117;
+    }
+}
+
+.diagnostico {
+    padding: $padding;
+    margin-top: $padding;
+    background: $color-card;
+    border-left: 4px solid $color-primario;
+
+    h3 {
+        font-size: 1.4rem;
+        margin-bottom: $padding;
+        color: $color-secundario;
+    }
+}
+
+.barra-contenedor {
+    width: $base * 30;
+    height: $base * 3;
+    background: lighten($color-card, 10%);
+    border-radius: 6px;
+    margin-bottom: $padding;
+}
+
+.barra-progreso {
+    width: $base * 20; // operador multiplicación
+    height: $base * 3;
+    background: $color-success;
+    border-radius: 6px;
+    box-shadow: 0 0 12px rgba(63, 185, 80, .5);
+}
+
+/* TARJETA TÉCNICA */
+.estado-sistema {
+    background: lighten($color-card, 4%);
+    padding: $padding;
+    border-left: 4px solid $color-success;
+    margin-bottom: $padding;
+    width: 260px;
+    font-size: 0.9rem;
+}
+
+.caja-#{$tipo-caja} {
+    width: 280px;
+    height: 80px;
+    background: lighten($color-card, 8%);
+    padding: $padding / 2;
+    border-left: 4px solid $color-primario;
+    margin-top: $padding;
+    color: $texto;
+    font-size: 0.95rem;
+}
+
+.footer {
+    text-align: center;
+    padding: $padding;
+    background: $color-card;
+    color: $color-secundario;
+    margin-top: $padding;
+    border-top: 1px solid $color-primario;
+}
